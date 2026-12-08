@@ -1,0 +1,37 @@
+# Archivos del sistema operativo
+.DS_Store
+Thumbs.db
+
+# Archivos de IDE (VS Code, IntelliJ)
+.vscode/
+.idea/
+*.iml
+*.ipr
+*.iws
+
+# Dependencias y builds (se sobreescriben con los .gitignore internos)
+node_modules/
+target/
+dist/
+build/
+# Dependencias de Node
+/node_modules
+npm-debug.log
+yarn-error.log
+
+# Build de Angular
+/dist
+/out-tsc
+/tmp
+
+# Entornos
+/src/environments/environment*.ts
+# Build de Maven/Gradle
+/target/
+/build/
+!**/src/main/**/target/
+!**/src/test/**/target/
+
+# Archivos de propiedades locales (posibles credenciales)
+/src/main/resources/application-*.properties
+/src/main/resources/application-*.yml
