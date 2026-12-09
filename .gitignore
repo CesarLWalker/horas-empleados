@@ -33,5 +33,16 @@ yarn-error.log
 !**/src/test/**/target/
 
 # Archivos de propiedades locales (posibles credenciales)
-/src/main/resources/application-*.properties
-/src/main/resources/application-*.yml
+
+# Secretos y configuración local (NO subir)
+.env
+.env.*
+!.env.example
+application-local.yml
+application-local.properties
+application-secret*.yml
+application-secret*.properties
+
+# IDEs
+.idea/
+*.iml
