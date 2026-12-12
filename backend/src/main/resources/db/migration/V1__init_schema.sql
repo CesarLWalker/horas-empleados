@@ -14,7 +14,7 @@ CREATE TABLE empleados (
     apellidos VARCHAR(150) NOT NULL,
     documento VARCHAR(20) NOT NULL UNIQUE,
     email VARCHAR(150) UNIQUE,
-    telefono VARCHAR(30),
+    celular VARCHAR(30),
     puesto_id BIGINT NOT NULL,
     sueldo_diario DECIMAL(12,2) NOT NULL,
     fecha_ingreso DATE NOT NULL,
