@@ -6,6 +6,7 @@ import jakarta.persistence.*;
 import lombok.*;
 
 import java.math.BigDecimal;
+import java.time.Instant;
 import java.time.LocalDate;
 
 @Entity
@@ -37,4 +38,5 @@ public class RegistroHoras extends BaseAuditableEntity {
 
     @Column(length = 500)
     private String observaciones;
+
 }

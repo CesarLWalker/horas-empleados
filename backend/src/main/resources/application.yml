@@ -28,7 +28,6 @@ spring:
         format_sql: true
         jdbc:
           time_zone: UTC
-        dialect: org.hibernate.dialect.MySQLDialect
         boot:
           allow_jdbc_metadata_access: require
 
@@ -63,3 +62,8 @@ spring:
     locations: classpath:db/migration
     baseline-on-migrate: true
     validate-on-migrate: true
+
+  app:
+    nomina:
+      jornada-diaria-horas: 8  # Horas que cubre el sueldo diario base
+      recargo-hora-extra: 1.5  # Multiplicador típico de hora extra
